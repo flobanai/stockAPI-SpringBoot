@@ -3,3 +3,6 @@ variables:
   - name: baseUrl
     value: http://localhost:8084
     description: ""
+  - name: token
+    value: ""
+    description: "Token JWT, rempli automatiquement par la requete Login"
