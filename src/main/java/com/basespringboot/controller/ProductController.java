@@ -4,19 +4,17 @@ import com.basespringboot.dto.ProductRequest;
 import com.basespringboot.dto.ProductResponse;
 import com.basespringboot.service.ProductService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
 @RestController
 @RequestMapping("/api/products")
+@RequiredArgsConstructor
 public class ProductController {
 
     private final ProductService service;
-
-    public ProductController(ProductService service) {
-        this.service = service;
-    }
 
     @GetMapping
     public List<ProductResponse> all() {

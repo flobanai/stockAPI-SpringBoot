@@ -4,19 +4,17 @@ import com.basespringboot.dto.CategoryRequest;
 import com.basespringboot.dto.CategoryResponse;
 import com.basespringboot.service.CategoryService;
 import jakarta.validation.Valid;
+import lombok.RequiredArgsConstructor;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
 @RestController
 @RequestMapping("/api/categories")
+@RequiredArgsConstructor
 public class CategoryController {
 
     private final CategoryService service;
-
-    public CategoryController(CategoryService service) {
-        this.service = service;
-    }
 
     @GetMapping
     public List<CategoryResponse> all() {
